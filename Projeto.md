@@ -14,11 +14,15 @@ NOTA = Um comentário qualquer sobre a operação
 
 ### preco_medio.txt  
 Preço médio por ativo:  
-`TICKER PRECO`...  
+> `TICKER PRECO` 1  
+> ...  
+> `TICKER PRECO` N  
 
 Operações que compõe o preço médio de cada ativo:  
 > `TICKER:`  
-> Operações...  
+> Operação 1  
+> ...  
+> Operação N  
 
 Ordenar por ticker em ordem alfabética. Cada ticker tem sua lista de operações de CV.
 
