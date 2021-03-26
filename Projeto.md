@@ -1,0 +1,11 @@
+## Formato da operação:  
+
+`DD/MM/YYYY CV QTD TICKER PRECO NOTA`  
+
+onde:  
+DD/MM/YYYY = Data da operação  
+CV = C ou V (Compra ou Venda)  
+QTD = Quantidade de ativos comprados  
+TICKER = Código ou nome do ativo  
+PRECO = Preço da unidade do ativo  
+NOTA = Um comentário qualquer sobre a operação  
