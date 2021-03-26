@@ -8,7 +8,7 @@ CV = C ou V (Compra ou Venda)
 QTD = Quantidade  
 TICKER = Código ou nome do ativo  
 PRECO = Preço da unidade do ativo  
-NOTA = Um comentário qualquer sobre a operação  
+NOTA = Um comentário qualquer sobre a operação (opcional)  
 
 ## Arquivos de saída da aplicação (TXT)  
 
