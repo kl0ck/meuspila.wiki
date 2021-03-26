@@ -9,3 +9,12 @@ QTD = Quantidade de ativos comprados
 TICKER = Código ou nome do ativo  
 PRECO = Preço da unidade do ativo  
 NOTA = Um comentário qualquer sobre a operação  
+
+## Arquivos de saída da aplicação (TXT)  
+...a definir...
+
+## Arquivos de saída da aplicação (PDF)  
+...a definir...  
+
+## Arquivos de saída da aplicação (Gráficos)  
+...a definir...  
