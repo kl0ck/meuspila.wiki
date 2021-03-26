@@ -11,7 +11,16 @@ PRECO = Preço da unidade do ativo
 NOTA = Um comentário qualquer sobre a operação  
 
 ## Arquivos de saída da aplicação (TXT)  
-...a definir...
+
+### preco_medio.txt  
+Preço médio por ativo:  
+`TICKER PRECO`...  
+
+Operações que compõe o preço médio de cada ativo:  
+> `TICKER:`  
+> Operações...  
+
+Ordenar por ticker em ordem alfabética. Cada ticker tem sua lista de operações de CV.
 
 ## Arquivos de saída da aplicação (PDF)  
 ...a definir...  
