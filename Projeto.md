@@ -14,8 +14,7 @@ NOTA = Um comentário qualquer sobre a operação (opcional)
 
 ### preco_medio.txt  
 
-O relatório deverá exibir o preço médio de compra e o preço médio de venda de cada ativo.  
-Ordenar por ticker em ordem alfabética. 
+O relatório exibe o preço médio de compra e o preço médio de venda de cada ativo.  
 
 ## Arquivos de saída da aplicação (PDF)  
 ...a definir...  
