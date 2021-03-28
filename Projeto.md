@@ -13,18 +13,9 @@ NOTA = Um comentário qualquer sobre a operação (opcional)
 ## Arquivos de saída da aplicação (TXT)  
 
 ### preco_medio.txt  
-Preço médio por ativo:  
-> `TICKER PRECO` 1  
-> ...  
-> `TICKER PRECO` N  
 
-Operações que compõe o preço médio de cada ativo:  
-> `TICKER:`  
-> Operação 1  
-> ...  
-> Operação N  
-
-Ordenar por ticker em ordem alfabética. Cada ticker tem sua lista de operações de CV.
+O relatório deverá exibir o preço médio de compra e o preço médio de venda de cada ativo.  
+Ordenar por ticker em ordem alfabética. 
 
 ## Arquivos de saída da aplicação (PDF)  
 ...a definir...  
